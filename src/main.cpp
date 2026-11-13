@@ -246,6 +246,7 @@ void setup() {
     Serial.println("[INFO] Sistema Single-MAC Evil Twin Operacional.");
 }
 
+// Looped requests
 void loop() {
     dnsServer.processNextRequest();
     server.handleClient();
