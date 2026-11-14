@@ -1,0 +1,17 @@
+CompileFlags:
+  Add:
+    - "-target"
+    - "xtensa-esp-elf"
+    - "-D__XTENSA__=1"
+    - "-DESP32"
+  Remove:
+    - "-mlongcalls"
+    - "-mtext-section-literals"
+    - "-fstrict-volatile-bitfields"
+    - "-mno-text-section-literals"
+    - "-fno-tree-switch-conversion"
+
+Diagnostics:
+  Suppress:
+    - "unsupported_machine_mode"
+    - "err_unsupported_machine_mode"
